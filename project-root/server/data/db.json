@@ -1,0 +1,33 @@
+{
+  "users": [
+    {
+      "username": "alice",
+      "passwordHash": "$2a$10$Jh7/X9ar.P2h756rgSt7i.sryvTH1lh7xYlnm54KL.d5GOvelJW/y",
+      "role": "user"
+    },
+    {
+      "username": "bob",
+      "passwordHash": "$2a$10$XWWqc9UraeJ7DSJOHYC5x.bzT7BT71hw5JYFT6gSpgYwLOvAlM4FO",
+      "role": "user"
+    },
+    {
+      "username": "admin",
+      "passwordHash": "$2a$10$KLVBdp2lmgx6ySsWO/zEeun7g4k4/eoypXc1w8V7ZC8Y8FiRl7Zbi",
+      "role": "admin"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "M7zGyCy6DF_WUqwLhPj5D",
+      "title": "Alice Task",
+      "description": "hello",
+      "createdBy": "alice"
+    },
+    {
+      "id": "OYJwGspAectx46qi4q1XO",
+      "title": "test task",
+      "description": "test task description",
+      "createdBy": "admin"
+    }
+  ]
+}
